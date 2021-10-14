@@ -18,7 +18,7 @@ SIP encryption: yes
 
 **If you are not using raspbx the certificate and private key location can be somewhere else. Use ssh to find out where. If you are using raspbx and its still not working, try switching the locations to certificate: `/etc/asterisk/keys/default.crt`, key: `/etc/asterisk/keys/default.key`.**
 
-3. Go to SIP Settings, under general scroll down to Audio Codecs. I have the these in the following order:
+3. Go to SIP Settings, under general scroll down to Audio Codecs. I have these in the following order:
 ```
 ulaw
 alaw
