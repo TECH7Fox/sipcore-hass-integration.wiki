@@ -2,6 +2,22 @@ Once you have your FreePBX installed and running, you need to configure it to wo
 
 1. Install Certificate Management in Admin modules > search online.
 2. Go to certificate management and create a default self-signed certificate. Apply Config.
+3. Go to Advanced Settings and make sure you have the following:
+```
+Enable Static Content: No
+Enable the mini-HTTP Server: Yes
+Enable TLS for the mini-HTTP Server: Yes
+HTTP Bind Port: 8088
+HTTPS Bind Port: 8089
+HTTPS TLS Certificate Location: /etc/asterisk/keys/intergration/certificate.pem
+HTTPS TLS Private Key Location: /etc/asterisk/keys/intergration/webserver.key
+
+SIP DTMF Signaling: auto
+SIP encryption: yes
+```
+
+**If you are not using raspbx the certificate and private key location can be somewhere else. Use ssh to find out where. If you are using raspbx and its still not working, try switching the locations to certificate: `/etc/asterisk/keys/default.crt`, key: `/etc/asterisk/keys/default.key`.**
+
 3. Go to SIP Settings, under general scroll down to Audio Codecs. I have the these in the following order:
 ```
 ulaw
