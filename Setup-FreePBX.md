@@ -57,7 +57,8 @@ Send RPID: Send P-Asserted_Identity Header
 Connection Type: friend
 Session Timers: Accept
 NAT Mode: Yes - (force_rport,comedia)
-Qualify: yes**, **Transport: All - WSS Primary
+Qualify: yes
+Transport: All - WSS Primary
 Enable AVPF: Yes
 Force AVP: Yes
 Enable ICE Support: Yes
